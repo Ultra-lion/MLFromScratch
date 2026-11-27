@@ -17,3 +17,4 @@ nn_model*
 stock_market_dataset/*
 stock_market_dataset
 jax_rnn_weights/*
+qwen_2_5_3b_omni_weights
